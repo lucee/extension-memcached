@@ -37,7 +37,9 @@
 
 	<target name="compile" depends="init" description="compile the source " >
 
-		<javac srcdir="${src}" source="11" target="11" destdir="${temp}/classes"  debug="true" debuglevel="lines,vars,source">
+		<javac srcdir="${src}" destdir="${temp}/classes"  debug="true" debuglevel="lines,vars,source">
+			<compilerarg value="--release"/>
+			<compilerarg value="11"/>
 			<classpath refid="classpath" />
 		</javac>
 
