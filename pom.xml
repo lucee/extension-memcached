@@ -11,8 +11,7 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.build.timestamp.format>yyyy-MM-dd HH:mm:ss</maven.build.timestamp.format>
-        <maven.compiler.source>11</maven.compiler.source>
-        <maven.compiler.target>11</maven.compiler.target>
+        <maven.compiler.release>11</maven.compiler.release>
         <id>16FF9B13-C595-4FA7-B87DED467B7E61A0</id>
         <image>https://raw.githubusercontent.com/lucee/extension-memcached/master/source/images/logo.png</image>
         <buildDate>${maven.build.timestamp}</buildDate>
@@ -156,8 +155,8 @@
                                     <property name="releaseType" value="${releaseType}"/>
                                     <property name="label" value="${label}"/>
                                     <property name="description" value="${project.description}"/>
-                                    <property name="srcversion" value="${maven.compiler.source}"/>
-                                    <property name="trgversion" value="${maven.compiler.target}"/>
+                                    <property name="srcversion" value="${maven.compiler.release}"/>
+                                    <property name="trgversion" value="${maven.compiler.release}"/>
                                 
 </ant>
                                 <condition property="isSnapshot" value="true" else="false">
